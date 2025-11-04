@@ -1,0 +1,51 @@
+Initialized processor
+add(2, 3) = 5
+Initialized processor
+add(2.5, 3.5) = 6.0
+Initialized processor
+add(hello,  world) = hello world
+Initialized processor
+divide(10, 2) = 5.0
+Initialized processor
+divide by zero attempted
+Initialized processor
+sqrt(4) = 2.0
+Initialized processor
+sqrt(0) = 0.0
+Initialized processor
+Initialized processor
+Initialized processor
+Initialized processor
+Initialized processor
+async_double(5) = 10
+Initialized processor
+Initialized processor
+Initialized processor
+add(2, 3) = 5
+Initialized processor
+add(2.5, 3.5) = 6.0
+Initialized processor
+add(hello,  world) = hello world
+Initialized processor
+divide(10, 2) = 5.0
+Initialized processor
+divide by zero attempted
+Initialized processor
+sqrt(4) = 2.0
+Initialized processor
+sqrt(0) = 0.0
+Initialized processor
+Initialized processor
+Initialized processor
+add(10, 0) = 10
+average() = 10.0
+Initialized processor
+add(10, 0) = 10
+add(20, 0) = 20
+average() = 15.0
+Initialized processor
+async_double(5) = 10
+Initialized processor
+Initialized processor
+add(1, 0) = 1
+memory cleared

@@ -1,0 +1,48 @@
+Initialized processor
+add(1, 2) = 3
+add(2.5, 3.5) = 6.0
+add(-1, 1) = 0
+Initialized processor
+add(hello,  world) = hello world
+add(abc, def) = abcdef
+Initialized processor
+divide(10, 2) = 5.0
+divide(5, 2) = 2.5
+divide by zero attempted
+Initialized processor
+sqrt(4) = 2.0
+sqrt(0) = 0.0
+Initialized processor
+add(1, 2) = 3
+add(3, 4) = 7
+average() = 5.0
+Initialized processor
+add(1, 2) = 3
+memory cleared
+Initialized processor
+context enter
+context exit
+Initialized processor
+add(1, 2) = 3
+add(2.5, 3.5) = 6.0
+add(-1, 1) = 0
+Initialized processor
+add(hello,  world) = hello world
+add(abc, def) = abcdef
+Initialized processor
+divide(10, 2) = 5.0
+divide(5, 2) = 2.5
+divide by zero attempted
+Initialized processor
+sqrt(4) = 2.0
+sqrt(0) = 0.0
+Initialized processor
+add(1, 2) = 3
+add(3, 4) = 7
+average() = 5.0
+Initialized processor
+add(1, 2) = 3
+memory cleared
+Initialized processor
+context enter
+context exit
